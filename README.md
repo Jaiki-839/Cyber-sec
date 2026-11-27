@@ -5,8 +5,15 @@ website, or log files for common security weaknesses, scores the result, and
 explains findings with optional AI assistance (via OpenRouter). Built as a
 one-day college project prototype — see **Limitations** below.
 
+> **New to the command line, or on Windows?** Follow
+> **[WINDOWS_GUIDE.md](WINDOWS_GUIDE.md)** instead of this README — it's a
+> complete, beginner-friendly, step-by-step walkthrough (no terminal
+> experience assumed) with exact commands and what you should expect to see
+> after each one.
+
 ## Quickstart (clone and run — no manual setup needed)
 
+**macOS / Linux:**
 ```bash
 git clone https://github.com/Jaiki-839/Cyber-sec.git
 cd Cyber-sec
@@ -14,6 +21,17 @@ cd Cyber-sec
 source .venv/bin/activate
 cybershield demo
 ```
+
+**Windows (PowerShell):**
+```powershell
+git clone https://github.com/Jaiki-839/Cyber-sec.git
+cd Cyber-sec
+.\setup.ps1
+.\.venv\Scripts\Activate.ps1
+cybershield demo
+```
+(For a fully detailed, beginner-friendly version of these steps, see
+**[WINDOWS_GUIDE.md](WINDOWS_GUIDE.md)**.)
 
 `setup.sh` creates a virtual environment, installs everything, and copies
 `.env.example` to `.env` for you. `cybershield demo` then runs a full
