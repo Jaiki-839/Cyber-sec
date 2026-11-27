@@ -115,6 +115,12 @@ Next steps:
 This can take **1–3 minutes** depending on your internet speed — it's
 downloading a handful of Python packages. That's normal.
 
+**Don't panic if you see a yellow/boxed message during this step** that
+mentions `BuildBackendWarning` or `editable installation` with `!!` bars
+around it — this is just Python's packaging tool being extra cautious. It
+is **completely normal and safe to ignore**. As long as the command
+eventually prints `Setup complete.` at the end, everything worked.
+
 ### If you get a red error about "running scripts is disabled on this system"
 
 Windows blocks running `.ps1` scripts by default for security. Fix it by

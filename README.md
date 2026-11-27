@@ -33,11 +33,16 @@ cybershield demo
 (For a fully detailed, beginner-friendly version of these steps, see
 **[WINDOWS_GUIDE.md](WINDOWS_GUIDE.md)**.)
 
-`setup.sh` creates a virtual environment, installs everything, and copies
-`.env.example` to `.env` for you. `cybershield demo` then runs a full
-end-to-end demonstration — codebase scan + log analysis — using the bundled
-synthetic sample project and sample logs in `demo/`. **No real target,
-API key, or extra setup is required to see the whole tool working.**
+`setup.sh` / `setup.ps1` create a virtual environment, install everything,
+and copy `.env.example` to `.env` for you. `cybershield demo` then runs a
+full end-to-end demonstration — codebase scan + log analysis — using the
+bundled synthetic sample project and sample logs in `demo/`. **No real
+target, API key, or extra setup is required to see the whole tool
+working.**
+
+> Note: during setup you may see a yellow/boxed `BuildBackendWarning`
+> message about "editable installation" — this is normal and harmless.
+> As long as it ends with `Setup complete.`, everything worked.
 
 Requires Python 3.9+ (check with `python3 --version`). Bandit is installed
 automatically as part of `setup.sh` and is used internally for Python code
